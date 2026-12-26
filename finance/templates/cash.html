@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    ADD CASH
+{% endblock %}
+
+{% block main %}
+
+    <form action="/cash" method="post">
+        <div class="mb-3">
+            <input type="number" name="cash" step="0.01" min="1" placeholder="Amount" class="form-control mx-auto w-auto">
+            <button type="submit" class="btn btn-primary">Add Cash</button>
+        </div>
+    </form>
+
+{% endblock %}

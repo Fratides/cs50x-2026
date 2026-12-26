@@ -1,0 +1,21 @@
+HTML tags:
+1. <header>
+2. <h1>
+3. <nav>
+4. <a>
+5. <section>
+6. <div>
+7. <p>
+8. <img>
+9. <label>
+10. <input>
+
+CSS properties:
+1. background-color
+2. color
+3. font-family
+4. padding
+5. border-radius
+
+JavaScript and Bootstrap:
+I used Bootstrap to style the layout and typography across the pages, and JavaScript to implement a dark/light theme toggle button that saves the user's preference in localStorage.

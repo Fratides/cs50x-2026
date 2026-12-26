@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>My Webpage</title>
+    </head>
+    <body>
+        <header>
+            <h1>hello, homepage</h1>
+        </header>
+
+        <label class="theme-switch" for="theme-toggle" title="Alternar tema">
+            <input type="checkbox" id="theme-toggle">
+            <div class="slider">
+                <span class="circle"></span>
+                <!-- tema claro -->
+                 <svg class="icon icon-sun" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 7a5 5 0 100 10 5 5 0 000-10zM12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                 </svg>
+                 <!-- tema escuro -->
+                  <svg class="icon icon-moon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
+                  </svg>
+            </div>
+        </label>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contato.html">Contato</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+        <h1 class="bem-vindo">Bem Vindo ao Meu Projeto CS50!😊</h1>
+        <section class="section-index">
+            <p>
+                Minha passagem pelo CS50x de Harvard consolidou minha base na ciência da computação, partindo do baixo nível até a criação de aplicações completas. Comecei dominando a linguagem C, onde aprofundei minha lógica de programação, gestão de memória e estruturas de dados.
+            <br>
+                Na sequência, avancei para Python e SQL para construir soluções mais ágeis e manipular bancos de dados relacionais com segurança. Por fim, uni todo esse conhecimento técnico ao desenvolvimento Web — combinando HTML, CSS, JavaScript e Flask — para transformar ideias em interfaces funcionais, responsivas e focadas na experiência do usuário.
+            </p>
+        </section>
+
+        <script src="script.js"></script>
+    </body>
+</html>

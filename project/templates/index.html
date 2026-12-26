@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Control</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+    <div class="title">
+        <h1>Inventory Control</h1>
+        <h2>Production</h2>
+        <button class="btn-sair" onclick="sair()">Exit</button>
+    </div>
+
+    <div class="product-register">
+        <form action="/add" method="post" style="display: contents;">
+            <label for="Product">Products</label>
+            <input type="text" id="Product" name="product" required>
+
+            <label for="Description">Description</label>
+            <input type="text" id="Description" name="description">
+
+            <label for="Amount">Amount</label>
+            <input type="number" step="any" id="Amount" name="amount" required>
+
+            <label for="Value">Value</label>
+            <input type="number" step="any" id="Value" name="value" required>
+
+            <button type="submit" id="Btn-ok">✓</button>
+        </form>
+    </div>
+
+    <hr>
+
+    <div style="max-width: 1100px; margin: 0 auto;">
+        <select id="filter-description" style="width: auto;">
+            <option value="">All descriptions</option>
+        </select>
+    </div>
+
+    <table class="inventory">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Value</th>
+                <th>Total</th>
+                <th><button id="delete-btn">✕</button></th>
+            </tr>
+        </thead>
+        <tbody class="table-body">
+            {% for item in itens %}
+            <tr data-id="{{ item['id'] }}">
+                <td>{{ item['product'] }}</td>
+                <td>{{ item['description'] }}</td>
+                <td>{{ item['amount'] }}</td>
+                <td>R$ {{ "%.2f"|format(item['value']) }}</td>
+                <td>R$ {{ "%.2f"|format(item['amount'] * item['value']) }}</td>
+                <td></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

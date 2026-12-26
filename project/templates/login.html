@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Configura a página e carrega a folha de estilos compartilhada. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Inventory Control</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Inventory Control</h1>
+    <p>Production</p>
+</header>
+
+<div class="container">
+
+    <div class="card" id="login-box">
+        <h2>Sign In</h2>
+
+        <form id="login-form" action="/login" method="post">
+        <div class="form-group">
+        <label for="login-user">Username</label>
+        <input type="text" id="login-user" name="username" required>
+        </div>
+        <div class="form-group">
+        <label for="login-pass">Password</label>
+        <input type="password" id="login-pass" name="password" required>
+        </div>
+        <button type="submit">Access Inventory</button>
+    </form>
+
+        <p class="msg" id="login-msg"></p>
+        <div class="toggle-link">
+            Don't have an account? <a onclick="alternarTela()">Sign Up</a>
+        </div>
+    </div>
+
+        <div class="card" id="register-box" style="display: none;">
+        <h2>Create Account</h2>
+        <form id="register-form" action="/register" method="post">
+            <div class="form-group">
+                <label for="reg-user">New Username</label>
+                <input type="text" id="reg-user" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="reg-pass">New Password</label>
+                <input type="password" id="reg-pass" name="password" required>
+            </div>
+            <button type="submit">Sign Up</button>
+        </form>
+        <p class="msg" id="reg-msg" style="color: green;">{{ sucesso or '' }}</p>
+        <div class="toggle-link">
+            Already have an account? <a onclick="alternarTela()">Sign In</a>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

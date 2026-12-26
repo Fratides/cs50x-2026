@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: It runs very quickly on already sorted lists (Omega(n)), but takes several seconds on reversed or random lists (O(n^2)).
+
+sort2 uses: Merge Sort
+
+How do you know?: It runs very quickly on all lists—sorted, reversed, and random—in O(n log n) time.
+
+sort3 uses: Selection Sort
+
+How do you know?: It takes several seconds on both sorted and reversed lists because it always scans the entire array in O(n^2) and Omega(n^2) time.

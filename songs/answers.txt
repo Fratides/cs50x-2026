@@ -1,0 +1,7 @@
+1. If songs.db contains the top 100 songs of one listener from 2018, how would you characterize their audio aura?
+
+Based on the average values (energy around 0.66, danceability around 0.72, and valence around 0.48), this listener's audio aura can be characterized as energetic, upbeat, and dance-oriented, with a balanced emotional mood that leans neither overly melancholic nor overly euphoric.
+
+2. Hypothesize about why the way you’ve calculated this aura might not be very representative of the listener. What better ways of calculating this aura would you propose?
+
+Taking a simple arithmetic mean of the top 100 songs treats every track equally, meaning the #1 most-played song has the exact same weight as the #100 song, and extreme outliers can skew the average. A better approach would be to calculate a weighted average based on play counts or total listening time per song, or use the median and mode to reflect the listener's most frequent mood without distortion from outliers.

@@ -1,0 +1,188 @@
+body{
+    background-color: #f6fcfc;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+body.dark-mode nav a,
+body.dark-mode .contatos a {
+        color: #6ea8fe;
+}
+body.dark-mode .div-sobre p {
+    background-color: #2b3035;
+    color: #f5f5f5;
+}
+ .dark-mode .section-index p{
+    color: black;
+}
+header{
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    text-align: right;
+    padding-right: 10px;
+    box-shadow: 1px 1px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+}
+
+nav a{
+    color: blue;
+    padding: 5px;
+}
+
+nav a:hover{
+    color: black
+}
+
+/* Botao tema */
+.theme-switch{
+    display: inline-block;
+    width: 64px;
+    height: 34px;
+    position: relative;
+    cursor: pointer;
+}
+
+.theme-switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background-color: #181818;
+    border-radius: 34px;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+}
+
+.circle{
+    position: absolute;
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    transition: transform 0.3s;
+    z-index: 2;
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    color: #ffffff;
+    z-index: 1;
+}
+
+.icon-sun {
+    margin-left: auto;
+}
+
+.icon-moon{
+    display: none;
+}
+
+.theme-switch input:checked + .slider {
+    background-color: #a3a3a3;
+}
+
+.theme-switch input:checked + .slider .circle {
+    transform: translateX(30px);
+}
+
+.theme-switch input:checked + .slider .icon-sun{
+    display: none;
+}
+
+.theme-switch input:checked + .slider .icon-moon{
+    display: block;
+}
+
+
+
+/* BEM VINDO */
+.bem-vindo{
+    text-align: center;
+    text-decoration: underline;
+}
+.section-index p{
+    padding: 20px;
+    background-color: #CCCCCC;
+}
+
+/* contato.html */
+.contatos{
+    padding: 20px;
+}
+
+.contatos a{
+    color: black;
+    font-weight: bold;
+
+}
+
+.contatos a:hover {
+    color: blue;
+}
+
+/* projetos.html */
+.project{
+    padding: 20px;
+}
+.project div{
+    margin: 50px;
+    display: inline-flex;
+    background-color: blue;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+.project a:hover{
+    color: lightblue;
+}
+.project a{
+    color: white;
+}
+
+/* sobre.html */
+.section-sobre h1{
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+.div-sobre img {
+    width: 20rem;
+    display: block;
+    margin: 0 auto 1rem;
+    border-radius: 20px;
+}
+
+.div-sobre p {
+    display: flex;
+    background-color: #CCCCCC;
+    font-weight: 600;
+    max-width: 600px;
+    margin: 1rem auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+

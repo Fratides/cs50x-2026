@@ -1,0 +1,280 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f2f4f7;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2933;
+}
+
+.title {
+    margin: 0;
+    padding: 18px;
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+}
+
+.title h1,
+.title h2 {
+    margin: 6px 0;
+}
+
+.title h2 {
+    color: white;
+}
+
+.btn-sair {
+    width: auto;
+    margin-top: 0;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background: #d93025;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.product-register {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    max-width: 360px;
+    margin: 24px auto 12px;
+    padding: 14px;
+    background: white;
+    border: 1px solid #dfe3e8;
+    border-radius: 8px;
+}
+
+.product-register label {
+    font-weight: bold;
+}
+
+.product-register input,
+#filter-description {
+    width: 100%;
+    height: 34px;
+    padding: 6px 9px;
+    border: 1px solid #cbd2d9;
+    border-radius: 6px;
+    background: white;
+}
+
+.product-register #Btn-ok {
+    display: flex;
+    width: 34px;
+    height: 34px;
+    align-self: flex-end;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+hr {
+    max-width: 1100px;
+    margin: 12px auto;
+    border: 0;
+    border-top: 1px solid #dfe3e8;
+}
+
+#filter-description {
+    display: block;
+    margin: 0 auto 12px;
+    min-width: 220px;
+}
+
+table {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #dfe3e8;
+    border-radius: 8px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.inventory th {
+    background: #e8edf3;
+    color: #374151;
+    font-size: 16px;
+}
+
+.table-body tr:hover {
+    background: #f8fafc;
+}
+
+.table-body tr:last-child td {
+    border-bottom: 0;
+}
+
+.delete-btn,
+#delete-btn {
+    margin-left: 8px;
+    border: 0;
+    border-radius: 5px;
+    padding: 4px 8px;
+    background: #ef4444;
+    color: white;
+    cursor: pointer;
+}
+
+#delete-btn {
+    width: auto;
+    height: 24px;
+    margin: 0 0 0 4px;
+    padding: 2px 6px;
+    font-size: 13px;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.col-check {
+    width: 70px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .product-register {
+        margin: 16px 12px;
+        align-items: stretch;
+    }
+
+    .product-register label,
+    .product-register input,
+    #Btn-ok {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+
+
+/* area do login */
+
+
+
+* { box-sizing: border-box; 
+font-family: Arial, sans-serif;
+margin: 0; 
+padding: 0; 
+}
+
+body {
+background-color: #f3f5f8;
+display: flex;
+flex-direction: column; 
+min-height: 100vh;
+}
+
+header {
+background-color: #16202a;
+color: white; 
+text-align: center; 
+padding: 25px; 
+}
+
+.container {
+flex: 1;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+
+.card {
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+width: 100%; 
+max-width: 380px; 
+}
+
+h2 {
+margin-bottom: 20px;
+color: #16202a;
+text-align: center;
+}
+
+.form-group {
+margin-bottom: 15px;
+}
+
+label {
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+color: #333;
+font-size: 14px;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 15px;
+}
+
+button {
+width: 100%;
+padding: 12px;
+background-color: #1a73e8;
+color: white;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+font-weight: bold;
+margin-top: 10px;
+}
+
+button:hover {
+background-color: #1557b0;
+}
+
+.toggle-link {
+text-align: center;
+margin-top: 15px;
+font-size: 14px;
+color: #555;
+}
+
+.toggle-link a { 
+color: #1a73e8;
+text-decoration: none;
+font-weight: bold;
+cursor: pointer; 
+}
+
+.msg {
+text-align: center;
+margin-top: 10px;
+font-size: 14px;
+color: #d93025;
+ }

@@ -1,0 +1,13 @@
+<!-- Copia o HTML do arquivo layout.html para evitar repetição de código. -->
+{% extends "layout.html" %}
+
+<!-- Marca o início da área onde o conteúdo único desta página entra. -->
+{% block content %}
+
+    <form action="/" method="post">
+        <input autocomplete="off" autofocus type="text" name="name" placeholder="Name">
+        <button type="submit">Greet</button>
+    </form>
+
+    <!-- Encerra o bloco "content"-->
+    {% endblock %}
